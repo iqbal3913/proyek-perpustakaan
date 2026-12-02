@@ -1,6 +1,8 @@
 node_modules/
 .venv/
 *.db
+*.sqlite
+*.sqlite3
 .env
 .env.local
 .DS_Store
