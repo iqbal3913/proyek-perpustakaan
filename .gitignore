@@ -9,3 +9,9 @@ node_modules/
 dist/
 build/
 *.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
